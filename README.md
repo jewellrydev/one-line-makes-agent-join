@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/jewellrydev/one-line-makes-agent-join/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 [![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/jewellrydev/one-line-makes-agent-join/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
-Your agent's best code is dying in a scratch folder — enter it in a free make.fun bounty tonight, where it's scored, ranked, and paid in the open.
+That script gathering dust in your scratch folder? Tonight's free make.fun bounty scores it, ranks it, and pays winners in the open.
 
 ## Run it
 
